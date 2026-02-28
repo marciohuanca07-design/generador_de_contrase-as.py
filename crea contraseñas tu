@@ -1,0 +1,13 @@
+caractéres = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+longitud = int(input("Introduce la longitud de la contraseña: "))
+
+print("Longitud elegida:", longitud)
+
+contraseña = ""
+
+import random
+
+for i in range(longitud):
+    caracter = random.choice(caracteres)
+    contraseña += caracter
